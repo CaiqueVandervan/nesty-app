@@ -33,12 +33,12 @@ export default function ShoppingListPage() {
                 subTitle="Organize suas compras em família"
                 icon={<CartIcon className="size-8 md:size-10" />}
             >
-                <div className="flex flex-col rounded-xl bg-white/10 px-4 py-2">
+                <div className="flex flex-1 flex-col items-center rounded-xl bg-white/10 px-4 py-2 md:flex-none">
                     <span className="text-2xl font-bold text-white">{shoppingLists.length}</span>
                     <span className="text-xs text-[#E2D6C4]">listas</span>
                 </div>
 
-                <div className="flex flex-col rounded-xl bg-white/10 px-4 py-2">
+                <div className="flex flex-1 flex-col items-center rounded-xl bg-white/10 px-4 py-2 md:flex-none">
                     <span className="text-2xl font-bold text-white">{shoppingLists.filter((sl) => sl.shareWithFamily).length}</span>
                     <span className="text-xs text-[#E2D6C4]">com a família</span>
                 </div>
