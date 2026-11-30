@@ -13,7 +13,7 @@ export default function CreateShoppingListForm() {
     }
 
     return (
-        <form className="mt-6 flex w-full flex-col gap-4 md:grid md:grid-cols-[1fr_0.2fr_0.1fr_0.2fr] md:items-start md:gap-3 2xl:gap-6"
+        <form className="mt-6 flex w-full flex-col gap-4 md:grid md:grid-cols-[1fr_0.2fr_auto_0.2fr] md:items-start md:gap-3 2xl:gap-6"
             onSubmit={handleSubmit(onSubmit)}>
             <div className="flex flex-col gap-1">
                 <label className="text-base font-semibold text-[#395E52] md:text-sm 2xl:text-md">
@@ -43,14 +43,12 @@ export default function CreateShoppingListForm() {
                 )}
             </div>
 
-            <div className="flex flex-col gap-1">
-                <span className="text-base font-semibold text-[#395E52] md:text-sm 2xl:text-md">
-                    Família
-                </span>
+            <div className="flex flex-col gap-1 md:items-center">
+                <label className="whitespace-nowrap text-base font-semibold text-[#395E52] md:text-sm 2xl:text-md">
+                    Compartilhar com Família
+                </label>
 
-                <label className="flex h-12 cursor-pointer items-center justify-between gap-2 rounded-lg ">
-                    <span className="text-base text-[#6B5A4A] md:text-sm 2xl:text-md">Compartilhar</span>
-
+                <label className="flex h-12 cursor-pointer items-center justify-center md:h-10 2xl:h-14">
                     <input className="peer sr-only"
                         type="checkbox"
                         {...register("shareWithFamily")} />
