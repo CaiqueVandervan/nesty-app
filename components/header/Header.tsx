@@ -6,7 +6,7 @@ import ProfileButton from "./ProfileButton";
 export default function Header() {
 
     return (
-        <header className="relative border-b-2 p-6 md:p-7 grid grid-cols-2 md:grid-cols-1 items-center bg-[#F5EBDD]">
+        <header className="relative p-6 md:p-7 grid grid-cols-2 md:grid-cols-1 items-center bg-[#F5EBDD] md:bg-transparent">
             <div className="md:hidden">
                 <MenuButton />
             </div>
