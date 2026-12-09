@@ -16,11 +16,11 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
                             Sua lista de compras
                         </h1>
 
-                        <p className="text-2xl font-bold text-[#6B5A4A] md:text-3xl 2xl:text-5xl">
+                        <p className="text-2xl font-bold text-[#6B5A4A] md:text-3xl 2xl:text-4xl">
                             mais simples em família
                         </p>
 
-                        <span className="mt-2 h-1 w-16 rounded-full bg-[#72957A]" />
+                        {/* <span className="mt-2 h-1 w-16 rounded-full bg-[#72957A]" />
 
                         <p className="hidden text-[#6B5A4A] md:block 2xl:text-lg mt-2">
                             Escaneie suas{" "}
@@ -29,7 +29,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
                             <span className="font-semibold text-[#395E52]">organiza suas compras</span>{" "}
                             e mostra onde você pode{" "}
                             <span className="font-semibold text-[#395E52]">economizar</span>.
-                        </p>
+                        </p> */}
                     </div>
                 </div>
 
