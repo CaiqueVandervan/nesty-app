@@ -22,12 +22,12 @@ export default function ListOfShoppingList({ shoppingLists }: ListOfShoppingList
     }
 
     return (
-        <section className="mt-6 flex flex-col flex-1 gap-3 md:overflow-y-auto md:pr-2">
+        <section className="mt-6 flex flex-col flex-1 gap-3 md:overflow-y-auto">
             <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
                 {shoppingLists.map((sl) => (
                     <li key={sl.id}>
 
-                        <Link href={`/lista-de-compras/${sl.id}`}
+                        <Link href={`/listas-de-compras/${sl.id}`}
                             className="flex h-full flex-col gap-3 rounded-xl border border-[#E2D6C4] bg-white p-4 transition-colors hover:border-[#395E52]">
 
                             <div className="flex items-start justify-between gap-2">
