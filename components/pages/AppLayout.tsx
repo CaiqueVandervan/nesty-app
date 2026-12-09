@@ -24,7 +24,7 @@ export default function AppLayout({ children }: AppLayoutProps) {
                 />
 
                 <Header />
-                <main className="flex flex-col overflow-y-auto flex-1">
+                <main className="flex flex-col overflow-y-auto flex-1 px-4">
                     {children}
                 </main>
             </div>

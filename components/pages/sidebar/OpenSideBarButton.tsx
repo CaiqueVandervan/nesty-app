@@ -1,4 +1,4 @@
-import SideBarIcon from "../icons/SideBarIcon";
+import SideBarIcon from "../../icons/SideBarIcon";
 
 interface OpenSideBarButtonProps {
     onClick: () => void

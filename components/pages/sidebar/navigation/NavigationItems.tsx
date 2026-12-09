@@ -1,9 +1,9 @@
 import { usePathname } from "next/navigation"
-import CartIcon from "../icons/CartIcon"
-import FamilyIcon from "../icons/FamilyIcon"
-import HistoryIcon from "../icons/HistoryIcon"
-import HouseIcon from "../icons/HouseIcon"
-import PriceTagsIcon from "../icons/PriceTagsIcon"
+import CartIcon from "../../../icons/CartIcon"
+import FamilyIcon from "../../../icons/FamilyIcon"
+import HistoryIcon from "../../../icons/HistoryIcon"
+import HouseIcon from "../../../icons/HouseIcon"
+import PriceTagsIcon from "../../../icons/PriceTagsIcon"
 import NavigationItem from "./NavigationItem"
 
 interface NavigationItemsProps {
@@ -29,8 +29,8 @@ export default function NavigationItems({ showItems }: NavigationItemsProps) {
                 <NavigationItem
                     showed={showItems}
                     icon={<CartIcon className="size-6" />}
-                    label="Lista de compras"
-                    href="/lista-de-compras"
+                    label="Listas de compras"
+                    href="/listas-de-compras"
                     pathName={pathName} />
             </li>
 

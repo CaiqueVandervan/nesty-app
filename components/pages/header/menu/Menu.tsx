@@ -1,4 +1,4 @@
-import NavigationItems from "@/components/navigation/NavigationItems"
+import NavigationItems from "@/components/pages/sidebar/navigation/NavigationItems"
 
 interface MenuProps {
     opened: boolean
